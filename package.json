@@ -1,0 +1,17 @@
+{
+  "name": "mexc-mean-reversion-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mexc", "trading-bot", "mean-reversion", "rsi", "bollinger-bands"],
+  "author": "",
+  "license": "ISC",
+  "description": "RSI + Bollinger Band mean reversion trading bot for MEXC exchange",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "mexc-sdk": "github:mrmikeo/mexc-api-sdk"
+  }
+}
