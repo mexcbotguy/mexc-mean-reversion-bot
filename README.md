@@ -71,17 +71,19 @@ You can also run in **"rsi_only"** or **"bb_only"** mode for single-indicator op
 
 ## Setup
 
-1. **Copy environment file:**
+1. **Clone Repo**
+   ```bash
+   git clone https://github.com/mexcbotguy/mexc-mean-reversion-bot
+   cd mexc-mean-reversion-bot
+   npm install
+   ```
+   
+2. **Copy environment file:**
    ```bash
    cp .env.example .env
    ```
 
-2. **Edit `.env`** with your MEXC API credentials and desired settings.
-
-3. **Install dependencies** (if not already done):
-   ```bash
-   npm install
-   ```
+3. **Edit `.env`** with your MEXC API credentials and desired settings.
 
 4. **Start the bot:**
    ```bash
